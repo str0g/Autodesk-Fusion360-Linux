@@ -84,6 +84,7 @@ Dxvk give the best performance. OpenGL is a option however read scripts interals
 - On one machine I had issue with setting up libraries automatically. Libraries should look like on image.
 
 [![Project Screenshot](doc/faq-libs-configuration.png)](https://github.com/str0g/Autodesk-Fusion360-Linux/blob/doc_update/doc/faq-libs-configuration.png)
+- Fusion 360 can get stuck at "Loading modules" or "Connecting to your data" depending on the Wine version. From the testing collected in [#9](https://github.com/str0g/Autodesk-Fusion360-Linux/issues/9): Wine 10.14 is the latest version confirmed compatible (10.0 also works on Arch, while 10.17 and 10.19 were reported broken). The "Connecting to your data" hang was bisected to a Wine regression (WineHQ [bug 58968](https://bugs.winehq.org/show_bug.cgi?id=58968), a duplicate of [58811](https://bugs.winehq.org/show_bug.cgi?id=58811)), unrelated to this installer. If you get stuck there, pin a known-good Wine version instead of the latest one.
 
 ### Tested on
 - ArchLinux with KDE (X11)
